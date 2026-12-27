@@ -1,42 +1,55 @@
-# Moon Full + Tide 🌙🌊
+# ماه و جزر و مد 🌙🌊
 
 <div dir="rtl">
 
-ویجت فارسی ماه و جزر و مد برای آیفون، با برنامه‌ی <span dir="ltr">Scriptable</span> (نسخه ۱۸).
+اپ وب فارسی برای دیدن وضعیت ماه و جزر و مد. روی گوشی نصب می‌شود و مانند یک برنامه باز می‌شود.
 
-## امکانات
+## چه چیزهایی نشان می‌دهد
 
-- **ویجت بزرگ (کامل):** فاز و روشنایی، مختصات، موقعیت ماه در آسمان، طلوع و غروب، جزر و مد
-- **ویجت متوسط (خلاصه):** فاز، روشنایی، موقعیت در آسمان و برج ماه و خورشید
-- محاسبات ماه آفلاین است؛ جزر و مد از <span dir="ltr">Open-Meteo</span> گرفته می‌شود و کلید <span dir="ltr">API</span> نمی‌خواهد
+- شکل فاز ماه، روشنایی و سن ماه
+- زمان ماه کامل و ماه نو بعدی
+- مختصات ماه، برج ماه و برج خورشید، فاصله از زمین
+- ارتفاع و سمت ماه، طلوع، گذر از نصف‌النهار و غروب
+- جزر و مدهای پیش رو
 
-## نصب
+## نصب روی گوشی
 
-1. برنامه‌ی <span dir="ltr">Scriptable</span> را از اپ استور نصب کنید.
-2. یک اسکریپت تازه بسازید و محتوای <span dir="ltr">MoonFullTide.js</span> را در آن بچسبانید.
-3. ویجت <span dir="ltr">Scriptable</span> با اندازه‌ی متوسط یا بزرگ به صفحه اضافه کنید و این اسکریپت را انتخاب کنید.
-4. اجازه‌ی دسترسی به موقعیت مکانی را بدهید. بدون آن، استانبول استفاده می‌شود.
+- **آیفون:** نشانی سایت را در Safari باز کنید، دکمه‌ی اشتراک‌گذاری و سپس «Add to Home Screen» را بزنید.
+- **اندروید:** نشانی را در Chrome باز کنید و از منو «Install app» یا «Add to Home screen» را بزنید.
+
+## راه‌اندازی در GitHub Pages
+
+1. همه‌ی فایل‌ها را در ریشه‌ی مخزن بگذارید.
+2. در **Settings ← Pages** گزینه‌ی **Deploy from a branch** و سپس شاخه‌ی `main` و پوشه‌ی `/ (root)` را انتخاب کنید.
+
+## فایل‌ها
+
+| فایل | کار |
+|---|---|
+| `index.html` | صفحه و ظاهر اپ |
+| `app.js` | محاسبات و دریافت داده |
+| `manifest.json` | تنظیمات نصب |
+| `sw.js` | کار بدون اینترنت |
+| `icon-*.png` | آیکون‌ها |
+
+## اینترنت و موقعیت مکانی
+
+- محاسبات ماه پس از اولین بازدید بدون اینترنت هم کار می‌کند. جزر و مد به اینترنت نیاز دارد.
+- برای دریافت جزر و مد، مختصات شما به Open-Meteo فرستاده می‌شود.
+- بدون اجازه‌ی دسترسی به مکان، استانبول نمایش داده می‌شود.
 
 ## توجه
 
-- زمان‌ها و مقادیر تقریبی‌اند.
-- داده‌ی جزر و مد برای دریانوردی مناسب نیست.
+مقادیر تقریبی‌اند و داده‌ی جزر و مد برای دریانوردی مناسب نیست.
+
+## منابع و مجوز
+
+- داده‌ی جزر و مد: [Open-Meteo](https://open-meteo.com/) (CC BY 4.0، رایگان برای استفاده‌ی غیرتجاری)
+- فرمول‌های نجومی بر پایه‌ی [SunCalc](https://github.com/mourner/suncalc) اثر Vladimir Agafonkin
+- مجوز: MIT، متن کامل در فایل `LICENSE`
 
 </div>
 
 ## English
 
-A Persian-language iPhone widget for Scriptable showing the moon phase, position, rise/set and tides.
-Add `MoonFullTide.js` to Scriptable, then place a medium or large widget.
-Values are approximate. Do not use for navigation.
-
-## Credits
-
-- Tide data: [Open-Meteo](https://open-meteo.com/) (CC BY 4.0; free tier is for non-commercial use)
-- Astronomical formulas based on [SunCalc](https://github.com/mourner/suncalc) by Vladimir Agafonkin (BSD-2-Clause, see LICENSE)
-
-## Web app (PWA)
-
-<div dir="rtl">
-فایل‌های این پوشه را در مخزن بگذارید و GitHub Pages را روشن کنید. در آیفون نشانی را در Safari باز کنید و از دکمه‌ی اشتراک‌گذاری «Add to Home Screen» را بزنید.
-</div>
+An installable Persian web app showing the moon phase, position, rise and set times, and tides. Values are approximate; do not use for navigation.
